@@ -21,7 +21,7 @@ The ojective of sfm is to estimate a 3D scene from 2D image sequences, and the o
 
 sfm has a pipeline that includes feature extraction, matching/tracking of feature points, compute **fundamental matrix** from corresponding feature points (at least **8** points needed), compute camera intrinsic parameters if not calibrated, compute the transformation (rotation/translation) between two consecutive camera poses, compute the 3D points via triangulation and store the 3d points, conduct bundle adjustment to optimize the 3D construction. Non-filter-based visual SLAM on top of sfm, also has map maintenence and loop closure.
 
-Note that it took me a while to understand what is **fundamental matrix**. It is related to epipolar lines, and the 3D geometric relationship between a 3D point to two cameras can be found <http://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/EPSRC_SSAZ/node18.html>. The reason why 8 points needed is that a line in 3D world is defined as the intersection of two planes, where each plane is defined by 4 parameters in 3D.
+**fundamental matrix** is an algebraic presentation of epipolar geometry. The key concepts of epipole, epipolar lines are shown here <http://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/EPSRC_SSAZ/node18.html>. You can find a formal algebraic presentation at <https://www.robots.ox.ac.uk/~vgg/hzbook/hzbook1/HZepipolar.pdf>. 
  
 # Simple hands-on tutorial to start
 
