@@ -5,16 +5,19 @@ Althoguh the materials used are all availbable online, the motivation here is to
 
 Please correct me if anything is wrongly or inappropriately stated. 
 
-# Surveys for have an overall view
-* To understand what is SLAM first. With this survey you should know a clear definition of SLAM, the sensors that can be used (not only monocular camera) for SLAM, how SLAM can be applied to different applications.
+# Surveys for having an overall view
+* To understand what is SLAM. With this survey you will have a clear definition of SLAM, the sensors that can be used (not only monocular camera) for SLAM, how SLAM can be applied to different applications.
 
-Cesar Cadena, Luca Carlone, Henry Carrillo, Yasir Latif, Davide Scaramuzza, Jos´e Neira, Ian Reid,
-and John J. Leonard, 'Past, Present, and Future of Simultaneous Localization and Mapping: Toward the Robust-Perception Age'
+**Past, Present, and Future of Simultaneous Localization and Mapping: Toward the Robust-Perception Age**, _Cesar Cadena, Luca Carlone, Henry Carrillo, Yasir Latif, Davide Scaramuzza, Jos´e Neira, Ian Reid,_
+_and John J. Leonard_, 
 
-* To understand visual SLAM, especially the recent methodology used in visual SLAM. With this survey,   
-Let me know if you don't have access
- 
-# Non-filter-based visual SLAM
+* To understand visual SLAM. With this survey, you should know the historical development of visualSLAM, the recent methodology used in visual SLAM, what is filter-based visual slam and non-filter-based visual slam, the pipeline of non-filter-based visual slam
+
+**A survey on non-filter-based monocular Visual SLAM systems**, _Georges Younes, Daniel Asmar, Elie Shammas_
+
+# Non-filter-based visual SLAM and structure from motion (sfm)
+
+
 
 # Simple hands-on tutorial to start
 
